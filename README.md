@@ -1,3 +1,4 @@
+# Classificação de Fitopatologias em Folhas: Uma Abordagem Baseada em Visão Computacional e Aprendizado Supervisionado por Priscila Araújo
 1. **Cromatismo (Espaço HSV):** Extração de um Histograma 3D ($8 \\times 8 \\times 8 = 512$ bins) focando na componente de matiz (*Hue*) para capturar cloroses (amarelamentos) e necroses foliares de forma imune a variações de iluminação.
 2. **Textura Espacial (Laplaciano):** Cálculo da Variância do Laplaciano (1 feature) para atuar como detector de altas frequências espaciais, identificando a rugosidade gerada por colônias de fungos e esporulações.
 3. **Early Fusion:** Concatenação em um vetor denso e altamente informativo de **513 dimensões**, padronizado via Z-score (`StandardScaler`).
